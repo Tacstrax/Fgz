@@ -1,0 +1,12 @@
+local sky = Instance.new("Sky")
+sky.Name = "CustomSky"
+sky.SkyboxBk = "rbxassetid://<16280166028>"
+sky.SkyboxDn = "rbxassetid://<16280166028>"
+sky.SkyboxFt = "rbxassetid://<16280166028>"
+sky.SkyboxLf = "rbxassetid://<16280166028>"
+sky.SkyboxRt = "rbxassetid://<16280166028>"
+sky.SkyboxUp = "rbxassetid://<16280166028>"
+
+
+ 
+
